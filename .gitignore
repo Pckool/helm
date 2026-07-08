@@ -5,16 +5,3 @@ test*.yaml
 charts/langsmith-observability/charts/*
 test*.csv
 .tmp/
-.env
-.env.*
-*.pem
-*.key
-*.crt
-*.p12
-*.pfx
-*.jks
-credentials.json
-token.json
-node_modules/
-__pycache__/
-.venv/
